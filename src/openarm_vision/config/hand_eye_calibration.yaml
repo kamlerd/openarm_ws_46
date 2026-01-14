@@ -1,0 +1,25 @@
+# Hand-Eye Calibration Configuration
+
+/**:
+  ros__parameters:
+    # Marker configuration
+    marker_type: 'aruco'  # Options: 'aruco', 'apriltag'
+    marker_size: 0.10  # Marker size in meters (10cm) - MUST match actual marker!
+    marker_id: 0
+    aruco_dict: 'DICT_6X6_250'  # ArUco dictionary type
+
+    # Robot frames
+    robot_base_frame: 'base_link'
+    end_effector_frame: 'openarm_left_hand_tcp'
+    camera_frame: 'camera_link'
+
+    # Calibration parameters
+    min_samples: 5  # Minimum number of calibration samples
+    save_file: '/home/fw/desktop/openarm_ws/hand_eye_calibration.yaml'  # Output file (absolute path)
+
+# Available ArUco dictionaries:
+# - DICT_4X4_50, DICT_4X4_100, DICT_4X4_250, DICT_4X4_1000
+# - DICT_5X5_50, DICT_5X5_100, DICT_5X5_250, DICT_5X5_1000
+# - DICT_6X6_50, DICT_6X6_100, DICT_6X6_250, DICT_6X6_1000
+# - DICT_7X7_50, DICT_7X7_100, DICT_7X7_250, DICT_7X7_1000
+# - DICT_ARUCO_ORIGINAL

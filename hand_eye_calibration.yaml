@@ -1,0 +1,15 @@
+camera_to_base_transform:
+  rotation:
+    w: -0.015554196424684148
+    x: -0.01583054313582867
+    y: 0.9984004081101754
+    z: -0.05200082656114468
+  translation:
+    x: 0.1533795130907138
+    y: -0.045340376190012986
+    z: 0.05020970420401206
+metadata:
+  base_frame: base_link
+  camera_frame: camera_link
+  end_effector_frame: openarm_left_hand_tcp
+  num_samples: 12

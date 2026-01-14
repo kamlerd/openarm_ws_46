@@ -1,0 +1,43 @@
+# Object Detection Configuration
+
+/**:
+  ros__parameters:
+    # Detection parameters
+    detection_method: 'hsv'  # Options: 'hsv', 'template', 'yolo'
+    object_name: 'banana'
+
+    # Camera parameters
+    camera_frame: 'camera_link'
+    base_frame: 'base_link'
+    publish_rate: 10.0
+
+    # Topic names
+    detection_pose_topic: '/banana_pose_vision'  # 避免与MuJoCo真值冲突
+    debug_image_topic: '/detection/debug_image'
+
+    # HSV color detection parameters for banana (yellow)
+    hsv_lower: [20, 100, 100]  # H, S, V lower bounds
+    hsv_upper: [30, 255, 255]  # H, S, V upper bounds
+    min_area: 1000  # Minimum contour area in pixels
+
+    # Object size parameters (for pose estimation)
+    object_length: 0.15  # meters
+    object_width: 0.05   # meters
+
+# Alternative HSV values for different objects:
+#
+# Red apple:
+#   hsv_lower: [0, 100, 100]
+#   hsv_upper: [10, 255, 255]
+#
+# Green apple:
+#   hsv_lower: [40, 50, 50]
+#   hsv_upper: [80, 255, 255]
+#
+# Blue object:
+#   hsv_lower: [100, 100, 100]
+#   hsv_upper: [130, 255, 255]
+#
+# Orange:
+#   hsv_lower: [10, 100, 100]
+#   hsv_upper: [20, 255, 255]
